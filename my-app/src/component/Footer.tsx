@@ -1,6 +1,8 @@
 
 export const Footer = () => {
   return (
-    <div>Footer</div>
+    <footer className="Footer">
+      <p>© 2026 My Website</p>
+    </footer>
   )
 }

@@ -17,6 +17,12 @@ img {
   max-width: 100%;
   height: auto;
 }
+.Body{
+    background-color: yellow;
+}
+.Footer{
+    background-color: red;
+}
 
 /* #r Styling for mobile first  */
 .app{
@@ -32,4 +38,10 @@ img {
         max-width: 1100px;
         margin:0 auto;
     }
+}
+
+/* #r styling for sections */
+section{
+    min-height:100vh;
+    scroll-margin-top: 2rem;
 }
